@@ -9,3 +9,16 @@
 <p align="center">
   <a href="https://yusuf-mete-aloglu.github.io/yusuf-mete-aloglu/" target="_blank" rel="noopener noreferrer">Links</a>
 </p>
+
+---
+
+## About
+
+I work on web projects and personal tools.
+
+## Selected Projects
+
+- [Karga İHA](https://github.com/yusuf-mete-aloglu/karga-iha): A site introducing the student team, its work, projects, and events.
+- [Kütüphanem](https://github.com/yusuf-mete-aloglu/kutuphanem-demo): A Turkish personal library app and browser demo.
+- [Links](https://github.com/yusuf-mete-aloglu/yusuf-mete-aloglu): A personal links and booking page.
+- [Portfolio](https://github.com/yusuf-mete-aloglu/portfolio): A personal portfolio of my projects and work.
